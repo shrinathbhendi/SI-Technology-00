@@ -13,6 +13,7 @@ import Home from "./components/Home";
 import About from "./components/About";
 import Products from "./components/Products";
 import Gallery from "./components/Gallery";
+import News from "./components/News";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -73,6 +74,7 @@ export default function App() {
 
               <Route path="/projects" element={<Projects />} />
               <Route path="/gallery" element={<Gallery />} />
+              <Route path="/news" element={<News />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/request-quote" element={<Quote />} />
               <Route path="*" element={<NotFound />} />

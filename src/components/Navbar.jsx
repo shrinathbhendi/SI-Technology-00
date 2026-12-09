@@ -119,10 +119,10 @@ export default function Navbar() {
               <img
                 src="/images/new logo.png"
                 alt="SI Technology Logo"
-                className="h-[40px] sm:h-[50px] lg:h-[58px] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                className="h-[42px] sm:h-[52px] lg:h-[60px] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
               />
             </div>
-            <span className="font-display font-black text-black text-base sm:text-lg lg:text-xl xl:text-[22px] tracking-wider uppercase select-none">
+            <span className="font-display font-black text-black text-lg sm:text-xl lg:text-2xl xl:text-[26px] tracking-wider uppercase select-none">
               S I TECHNOLOGY
             </span>
           </Link>
@@ -217,6 +217,17 @@ export default function Navbar() {
               }
             >
               Gallery
+            </NavLink>
+
+            <NavLink
+              to="/news"
+              onClick={() => setDropdownOpen(false)}
+              className={({ isActive }) =>
+                `px-3.5 lg:px-4 py-2.5 text-xs lg:text-[13.5px] xl:text-sm font-bold uppercase tracking-wider transition-colors ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
+                }`
+              }
+            >
+              News
             </NavLink>
 
             <NavLink
@@ -337,6 +348,13 @@ export default function Navbar() {
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   Gallery
+                </Link>
+                <Link
+                  to="/news"
+                  className="hover:text-blue-400 border-b border-blue-900/50 pb-3"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  News
                 </Link>
                 <Link
                   to="/contact"

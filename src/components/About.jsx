@@ -391,22 +391,20 @@ export default function About() {
                     >
                       {/* Circle Node */}
                       <div
-                        className={`w-11 h-11 sm:w-14 sm:h-14 rounded-full flex items-center justify-center font-mono font-black text-xs sm:text-sm transition-all duration-300 shadow-xl ${
-                          isActive
+                        className={`w-11 h-11 sm:w-14 sm:h-14 rounded-full flex items-center justify-center font-mono font-black text-xs sm:text-sm transition-all duration-300 shadow-xl ${isActive
                             ? "bg-white text-blue-600 ring-4 ring-sky-400/80 scale-110 shadow-[0_0_30px_rgba(255,255,255,0.9)]"
                             : isPassed
-                            ? "bg-gradient-to-tr from-blue-600 to-sky-400 text-white border-2 border-white"
-                            : "bg-slate-950/90 text-slate-400 border-2 border-slate-800 hover:border-white hover:text-white"
-                        }`}
+                              ? "bg-gradient-to-tr from-blue-600 to-sky-400 text-white border-2 border-white"
+                              : "bg-slate-950/90 text-slate-400 border-2 border-slate-800 hover:border-white hover:text-white"
+                          }`}
                       >
                         {step.num}
                       </div>
 
                       {/* Node Label */}
                       <span
-                        className={`hidden sm:block mt-2 text-xs font-mono uppercase tracking-wider transition-colors ${
-                          isActive ? "text-white font-black drop-shadow-sm" : "text-slate-400 group-hover:text-white"
-                        }`}
+                        className={`hidden sm:block mt-2 text-xs font-mono uppercase tracking-wider transition-colors ${isActive ? "text-white font-black drop-shadow-sm" : "text-slate-400 group-hover:text-white"
+                          }`}
                       >
                         {step.title}
                       </span>
@@ -521,9 +519,8 @@ export default function About() {
                                 setActiveProcessStep(i);
                                 setIsProcessAutoPlaying(false);
                               }}
-                              className={`h-2.5 rounded-full transition-all duration-300 ${
-                                i === activeProcessStep ? "w-8 bg-sky-400 shadow-[0_0_10px_rgba(56,189,248,0.8)]" : "w-2.5 bg-blue-900/80 hover:bg-blue-800"
-                              }`}
+                              className={`h-2.5 rounded-full transition-all duration-300 ${i === activeProcessStep ? "w-8 bg-sky-400 shadow-[0_0_10px_rgba(56,189,248,0.8)]" : "w-2.5 bg-blue-900/80 hover:bg-blue-800"
+                                }`}
                             />
                           ))}
                         </div>
@@ -783,11 +780,10 @@ export default function About() {
                     style={{ left: `${leftPct}%`, top: `${topPct}%` }}
                     whileHover={{ scale: isActive ? 1.3 : 1.2, rotate: 12 }}
                     whileTap={{ scale: 0.9 }}
-                    className={`absolute -translate-x-1/2 -translate-y-1/2 transition-all duration-500 ease-out z-20 flex items-center justify-center rounded-full ${
-                      isActive
+                    className={`absolute -translate-x-1/2 -translate-y-1/2 transition-all duration-500 ease-out z-20 flex items-center justify-center rounded-full ${isActive
                         ? "w-14 h-14 sm:w-20 sm:h-20 bg-gradient-to-tr from-blue-600 via-blue-500 to-sky-400 text-white shadow-2xl shadow-blue-500/60 border-4 border-white scale-125 ring-4 ring-blue-400/40"
                         : "w-11 h-11 sm:w-16 sm:h-16 bg-white border border-slate-200 shadow-xl text-blue-600 hover:border-blue-400 hover:scale-110"
-                    }`}
+                      }`}
                   >
                     <IconComp className={`${isActive ? "w-6 h-6 sm:w-8 sm:h-8" : "w-5 h-5 sm:w-7 sm:h-7"} transition-transform duration-300`} />
                   </motion.button>
@@ -833,9 +829,8 @@ export default function About() {
                             setActivePhilosophy(i);
                             setIsPhilosophyAutoPlaying(false);
                           }}
-                          className={`h-1.5 sm:h-2 rounded-full transition-all duration-300 ${
-                            activePhilosophy === i ? "w-5 sm:w-6 bg-blue-600" : "w-1.5 sm:w-2 bg-slate-300 hover:bg-slate-400"
-                          }`}
+                          className={`h-1.5 sm:h-2 rounded-full transition-all duration-300 ${activePhilosophy === i ? "w-5 sm:w-6 bg-blue-600" : "w-1.5 sm:w-2 bg-slate-300 hover:bg-slate-400"
+                            }`}
                         />
                       ))}
                     </div>
@@ -992,7 +987,7 @@ export default function About() {
           <div className="absolute inset-0 bg-grid-pattern opacity-[0.03] pointer-events-none" />
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-8 sm:space-y-10">
-            
+
             {/* Centered Section Header */}
             <div className="text-center max-w-3xl mx-auto space-y-2">
               <span className="inline-flex items-center gap-2 bg-slate-900 text-white rounded-full px-4 py-1.5 text-xs font-mono font-bold uppercase tracking-wider shadow-sm">
@@ -1009,7 +1004,7 @@ export default function About() {
 
             {/* 2-Column Speech Bubble Cards */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch pt-4">
-              
+
               {/* Card 1: Founder / Leadership Statement */}
               <motion.div
                 initial={{ opacity: 0, y: 25 }}
@@ -1023,7 +1018,7 @@ export default function About() {
 
                 {/* Main Speech Card Outer Wrapper with thick border */}
                 <div className="relative z-10 bg-white border-[5px] sm:border-[6px] border-slate-900 rounded-[2.2rem] sm:rounded-[2.5rem] p-6 sm:p-8 shadow-2xl flex flex-col justify-between min-h-[310px]">
-                  
+
                   {/* Top Right Speech Avatar Bubble Icon */}
                   <div className="absolute -top-7 right-6 sm:right-8 flex flex-col items-center">
                     <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-slate-900 text-white border-4 border-white flex items-center justify-center shadow-xl">
@@ -1086,7 +1081,7 @@ export default function About() {
                 <div className="absolute top-0 left-0 w-3/4 h-1/2 bg-slate-900 rounded-[2.5rem] -rotate-2 -z-0 opacity-95 shadow-lg" />
 
                 <div className="relative z-10 bg-white border-[5px] sm:border-[6px] border-slate-900 rounded-[2.2rem] sm:rounded-[2.5rem] p-6 sm:p-8 shadow-2xl flex flex-col justify-between min-h-[310px]">
-                  
+
                   <div className="absolute -top-7 right-6 sm:right-8 flex flex-col items-center">
                     <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-slate-900 text-white border-4 border-white flex items-center justify-center shadow-xl">
                       <Target size={26} className="text-white" />
