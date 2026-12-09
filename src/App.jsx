@@ -60,7 +60,7 @@ export default function App() {
     <HelmetProvider>
       <Router>
         <ScrollToTop />
-        <div className="flex flex-col min-h-screen bg-dark-50 text-dark-800 antialiased">
+        <div className="flex flex-col min-h-screen bg-dark-50 text-dark-800 antialiased overflow-x-hidden">
           {/* Header Navigation */}
           <Navbar />
           

@@ -329,7 +329,7 @@ export default function Home() {
         {/* ─── HERO SLIDER SECTION ─── */}
         <section
           ref={heroRef}
-          className="relative mt-[88px] sm:mt-[96px] lg:mt-[104px] py-8 pb-10 sm:py-10 lg:py-12 min-h-0 sm:min-h-[52vh] lg:min-h-[60vh] flex items-center justify-center text-slate-800 overflow-hidden bg-gradient-to-b from-slate-50 via-white to-slate-100/50"
+          className="relative mt-[92px] sm:mt-[100px] lg:mt-[108px] py-6 pb-10 sm:py-10 lg:py-12 min-h-0 sm:min-h-[52vh] lg:min-h-[60vh] flex items-center justify-center text-slate-800 overflow-hidden bg-gradient-to-b from-slate-50 via-white to-slate-100/50"
         >
           {/* Background Image of Hero Section */}
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none z-0 opacity-[0.15] overflow-hidden">
@@ -347,7 +347,7 @@ export default function Home() {
           />
 
           {/* Content Wrapper */}
-          <div className="relative z-10 w-full max-w-7xl mx-auto px-3 xs:px-4 sm:px-12 lg:px-16">
+          <div className="relative z-10 w-full max-w-7xl mx-auto px-8 xs:px-10 sm:px-14 lg:px-16">
             <AnimatePresence mode="wait">
               <motion.div
                 key={heroSlide}
@@ -355,20 +355,20 @@ export default function Home() {
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: -40 }}
                 transition={{ duration: 0.5, ease: [0.25, 0.46, 0.45, 0.94] }}
-                className="grid grid-cols-12 gap-2 xs:gap-3 sm:gap-6 lg:gap-8 items-center min-h-0 sm:min-h-[420px]"
+                className="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 lg:gap-8 items-center min-h-0 sm:min-h-[420px]"
               >
-                {/* LEFT COLUMN: Direct Product PNG Image (5 cols mobile, 6 cols desktop) */}
-                <div className="col-span-5 sm:col-span-6 flex items-center justify-center lg:justify-start relative p-0 lg:-ml-6 pr-1 xs:pr-2 lg:pr-6 overflow-visible">
+                {/* LEFT COLUMN: Direct Product PNG Image */}
+                <div className="md:col-span-6 flex items-center justify-center md:justify-start relative p-0 md:-ml-2 lg:-ml-6 md:pr-4 lg:pr-6 overflow-visible">
                   <img
                     src={heroSlides[heroSlide].image}
                     alt={heroSlides[heroSlide].title1}
-                    className={`w-full max-w-full h-[180px] xs:h-[220px] sm:h-[320px] md:h-[390px] lg:h-[460px] xl:h-[500px] object-contain filter drop-shadow-[0_22px_35px_rgba(15,23,42,0.35)] hover:scale-105 transition-all duration-700`}
+                    className={`w-full max-w-[280px] xs:max-w-[340px] sm:max-w-[420px] md:max-w-full h-[190px] xs:h-[230px] sm:h-[300px] md:h-[380px] lg:h-[460px] xl:h-[500px] object-contain filter drop-shadow-[0_22px_35px_rgba(15,23,42,0.35)] hover:scale-105 transition-all duration-700`}
                   />
                 </div>
 
-                {/* RIGHT COLUMN: Slide Text Content (7 cols mobile, 6 cols desktop) */}
-                <div className="col-span-7 sm:col-span-6 flex flex-col items-start text-left px-1 xs:px-2 sm:px-0 space-y-2 sm:space-y-3">
-                  <h1 className="text-[16px] xs:text-[19px] sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-display font-black uppercase leading-tight tracking-tight sm:tracking-tight mb-1 sm:mb-3">
+                {/* RIGHT COLUMN: Slide Text Content */}
+                <div className="md:col-span-6 flex flex-col items-center md:items-start text-center md:text-left px-1 sm:px-0 space-y-2.5 sm:space-y-3">
+                  <h1 className="text-xl xs:text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-display font-black uppercase leading-tight tracking-tight mb-1 sm:mb-3">
                     <span className="block font-black text-[#0f172a] tracking-tight drop-shadow-[0_4px_12px_rgba(0,0,0,0.3)]">
                       {heroSlides[heroSlide].title1}
                     </span>
@@ -377,12 +377,12 @@ export default function Home() {
                     </span>
                   </h1>
 
-                  <p className="text-[11px] xs:text-[12px] sm:text-sm lg:text-base xl:text-lg font-semibold text-slate-800 tracking-normal mb-3 sm:mb-5 leading-snug sm:leading-relaxed max-w-lg bg-white/90 border border-slate-200/90 px-4 py-2 rounded-2xl shadow-sm">
+                  <p className="text-xs xs:text-sm lg:text-base xl:text-lg font-semibold text-slate-800 tracking-normal mb-2 sm:mb-4 leading-snug sm:leading-relaxed max-w-lg bg-white/90 border border-slate-200/90 px-4 py-2 rounded-2xl shadow-sm">
                     {heroSlides[heroSlide].subtitle}
                   </p>
 
                   {/* Action Buttons Group */}
-                  <div className="flex flex-wrap items-center gap-2.5 xs:gap-3 sm:gap-4 pt-1">
+                  <div className="flex flex-wrap items-center justify-center md:justify-start gap-2.5 xs:gap-3 sm:gap-4 pt-1">
                     {/* Services Button */}
                     <Link
                       to="/products"

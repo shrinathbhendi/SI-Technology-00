@@ -15,7 +15,7 @@ export default function Navbar() {
   const dropdownRef = useRef(null);
   const location = useLocation();
 
-  // Handle scroll to make top-bar slide up
+  // Handle scroll to add shadow when scrolled while keeping top-bar & navbar sticky
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 30);
@@ -46,41 +46,41 @@ export default function Navbar() {
     <>
       {/* ─── FULL-WIDTH HEADER WRAPPER ─── */}
       <header
-        className={`fixed top-0 left-0 right-0 z-50 w-full transition-transform duration-300 ${isScrolled ? "-translate-y-8 shadow-md" : "translate-y-0"
+        className={`fixed top-0 left-0 right-0 z-50 w-full transition-shadow duration-300 ${isScrolled ? "shadow-md" : ""
           }`}
       >
-        {/* 1. TOP BAR (Height: 32px / h-8) */}
-        <div className="h-8 bg-[#0a1128] text-white flex items-center justify-between px-4 sm:px-6 lg:px-8 select-none border-b border-blue-900/40">
+        {/* 1. TOP BAR (Height: 36px / h-9) */}
+        <div className="h-9 bg-[#0a1128] text-white flex items-center justify-between px-2.5 xs:px-4 sm:px-6 lg:px-8 select-none border-b border-blue-900/40">
           {/* Left: Contact Info */}
-          <div className="flex items-center gap-4 sm:gap-6">
+          <div className="flex items-center gap-2.5 xs:gap-4 sm:gap-6 min-w-0">
             <a
               href={`tel:${SITE_CONFIG.contact.phoneTel}`}
-              className="flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold text-blue-200 hover:text-white transition-colors"
+              className="flex items-center gap-1 xs:gap-1.5 text-[10px] sm:text-xs font-semibold text-blue-200 hover:text-white transition-colors whitespace-nowrap"
             >
-              <Phone size={12} className="text-blue-400" />
+              <Phone size={12} className="text-blue-400 shrink-0" />
               <span>{SITE_CONFIG.contact.phone}</span>
             </a>
             <a
               href={`mailto:${SITE_CONFIG.contact.email}`}
-              className="flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold text-blue-200 hover:text-white transition-colors"
+              className="flex items-center gap-1 xs:gap-1.5 text-[10px] sm:text-xs font-semibold text-blue-200 hover:text-white transition-colors whitespace-nowrap"
             >
-              <Mail size={12} className="text-blue-400" />
+              <Mail size={12} className="text-blue-400 shrink-0" />
               <span className="hidden sm:inline">{SITE_CONFIG.contact.email}</span>
               <span className="inline sm:hidden">Email</span>
             </a>
           </div>
 
           {/* Right: Social icons (Insta -> YT -> LinkedIn in original brand colors) */}
-          <div className="flex items-center gap-2 sm:gap-2.5">
+          <div className="flex items-center gap-1.5 xs:gap-2.5 sm:gap-3 shrink-0">
             {/* 1. Instagram */}
             <a
               href={SITE_CONFIG.social.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-6 h-6 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] flex items-center justify-center text-white transition-all hover:scale-110 shadow-sm"
+              className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] flex items-center justify-center text-white transition-all hover:scale-110 shadow-sm"
               aria-label="Instagram"
             >
-              <FaInstagram size={13} />
+              <FaInstagram size={14} className="sm:w-[15px] sm:h-[15px]" />
             </a>
 
             {/* 2. YouTube */}
@@ -88,10 +88,10 @@ export default function Navbar() {
               href={SITE_CONFIG.social.youtube}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-6 h-6 rounded-full bg-[#FF0000] hover:bg-[#d90000] flex items-center justify-center text-white transition-all hover:scale-110 shadow-sm"
+              className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#FF0000] hover:bg-[#d90000] flex items-center justify-center text-white transition-all hover:scale-110 shadow-sm"
               aria-label="YouTube"
             >
-              <FaYoutube size={13} />
+              <FaYoutube size={14} className="sm:w-[15px] sm:h-[15px]" />
             </a>
 
             {/* 3. LinkedIn */}
@@ -99,41 +99,41 @@ export default function Navbar() {
               href={SITE_CONFIG.social.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-6 h-6 rounded-full bg-[#0A66C2] hover:bg-[#004182] flex items-center justify-center text-white transition-all hover:scale-110 shadow-sm"
+              className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#0A66C2] hover:bg-[#004182] flex items-center justify-center text-white transition-all hover:scale-110 shadow-sm"
               aria-label="LinkedIn"
             >
-              <FaLinkedinIn size={13} />
+              <FaLinkedinIn size={14} className="sm:w-[15px] sm:h-[15px]" />
             </a>
           </div>
         </div>
 
         {/* 2. MAIN NAVIGATION BAR (Small compact header height) */}
-        <div className="h-14 sm:h-16 lg:h-18 bg-white border-b border-blue-100 flex items-center justify-between px-4 sm:px-6 lg:px-8 xl:px-10 shadow-sm">
+        <div className="h-14 sm:h-16 lg:h-[72px] bg-white border-b border-blue-100 flex items-center justify-between px-3 xs:px-4 sm:px-6 lg:px-6 xl:px-10 shadow-sm">
           {/* Logo */}
           <Link
             to="/"
             onClick={() => setMobileMenuOpen(false)}
-            className="flex items-center gap-2 sm:gap-3 shrink-0 py-0 group"
+            className="flex items-center gap-1.5 xs:gap-2 sm:gap-3 shrink-0 py-0 group"
           >
             <div className="flex items-center">
               <img
                 src="/images/new logo.png"
                 alt="SI Technology Logo"
-                className="h-[42px] sm:h-[52px] lg:h-[60px] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                className="h-[36px] xs:h-[42px] sm:h-[52px] lg:h-[60px] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
               />
             </div>
-            <span className="font-display font-black text-black text-lg sm:text-xl lg:text-2xl xl:text-[26px] tracking-wider uppercase select-none">
+            <span className="font-display font-black text-black text-[15px] xs:text-lg sm:text-xl lg:text-[21px] xl:text-[26px] tracking-wider uppercase select-none whitespace-nowrap">
               S I TECHNOLOGY
             </span>
           </Link>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden lg:flex items-center gap-1.5 xl:gap-3">
+          <nav className="hidden lg:flex items-center gap-0.5 xl:gap-2.5">
             <NavLink
               to="/"
               onClick={() => setDropdownOpen(false)}
               className={({ isActive }) =>
-                `px-3.5 lg:px-4 py-2.5 text-xs lg:text-[13.5px] xl:text-sm font-bold uppercase tracking-wider transition-colors ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
+                `px-2.5 xl:px-4 py-2.5 text-xs xl:text-sm font-bold uppercase tracking-wider transition-colors whitespace-nowrap ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
                 }`
               }
             >
@@ -144,7 +144,7 @@ export default function Navbar() {
               to="/about"
               onClick={() => setDropdownOpen(false)}
               className={({ isActive }) =>
-                `px-3.5 lg:px-4 py-2.5 text-xs lg:text-[13.5px] xl:text-sm font-bold uppercase tracking-wider transition-colors ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
+                `px-2.5 xl:px-4 py-2.5 text-xs xl:text-sm font-bold uppercase tracking-wider transition-colors whitespace-nowrap ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
                 }`
               }
             >
@@ -161,7 +161,7 @@ export default function Navbar() {
               <div className="flex items-center gap-0.5 cursor-pointer">
                 <Link
                   to="/products"
-                  className={`px-3.5 lg:px-4 py-2.5 text-xs lg:text-[13.5px] xl:text-sm font-bold uppercase tracking-wider transition-colors ${location.pathname.includes("/products")
+                  className={`px-2.5 xl:px-4 py-2.5 text-xs xl:text-sm font-bold uppercase tracking-wider transition-colors whitespace-nowrap ${location.pathname.includes("/products")
                       ? "text-blue-600 underline decoration-2 underline-offset-4 font-black"
                       : "text-slate-700 hover:text-blue-600"
                     }`}
@@ -212,7 +212,7 @@ export default function Navbar() {
               to="/gallery"
               onClick={() => setDropdownOpen(false)}
               className={({ isActive }) =>
-                `px-3.5 lg:px-4 py-2.5 text-xs lg:text-[13.5px] xl:text-sm font-bold uppercase tracking-wider transition-colors ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
+                `px-2.5 xl:px-4 py-2.5 text-xs xl:text-sm font-bold uppercase tracking-wider transition-colors whitespace-nowrap ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
                 }`
               }
             >
@@ -223,7 +223,7 @@ export default function Navbar() {
               to="/news"
               onClick={() => setDropdownOpen(false)}
               className={({ isActive }) =>
-                `px-3.5 lg:px-4 py-2.5 text-xs lg:text-[13.5px] xl:text-sm font-bold uppercase tracking-wider transition-colors ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
+                `px-2.5 xl:px-4 py-2.5 text-xs xl:text-sm font-bold uppercase tracking-wider transition-colors whitespace-nowrap ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
                 }`
               }
             >
@@ -234,7 +234,7 @@ export default function Navbar() {
               to="/contact"
               onClick={() => setDropdownOpen(false)}
               className={({ isActive }) =>
-                `px-3.5 lg:px-4 py-2.5 text-xs lg:text-[13.5px] xl:text-sm font-bold uppercase tracking-wider transition-colors ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
+                `px-2.5 xl:px-4 py-2.5 text-xs xl:text-sm font-bold uppercase tracking-wider transition-colors whitespace-nowrap ${isActive ? "text-blue-600 underline decoration-2 underline-offset-4 font-black" : "text-slate-700 hover:text-blue-600"
                 }`
               }
             >
@@ -243,10 +243,10 @@ export default function Navbar() {
           </nav>
 
           {/* Contact Button */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <Link
               to="/request-quote"
-              className="hidden sm:inline-block bg-blue-600 hover:bg-blue-700 text-white font-display font-black tracking-wider text-xs sm:text-sm px-6 py-2.5 rounded-full uppercase transition-all duration-300 shadow-md shadow-blue-600/30 hover:shadow-lg hover:shadow-blue-600/40 no-underline hover:-translate-y-0.5"
+              className="hidden sm:inline-block bg-blue-600 hover:bg-blue-700 text-white font-display font-black tracking-wider text-xs xl:text-sm px-4 xl:px-6 py-2.5 rounded-full uppercase transition-all duration-300 shadow-md shadow-blue-600/30 hover:shadow-lg hover:shadow-blue-600/40 no-underline hover:-translate-y-0.5 whitespace-nowrap"
             >
               Request a Quote
             </Link>
@@ -271,7 +271,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-0 bg-[#0a1128]/98 backdrop-blur-xl text-white z-40 pt-24 pb-8 px-6 overflow-y-auto flex flex-col justify-between lg:hidden"
+            className="fixed inset-0 bg-[#0a1128]/98 backdrop-blur-xl text-white z-40 pt-28 pb-8 px-6 overflow-y-auto flex flex-col justify-between lg:hidden"
           >
             <div className="space-y-6">
               {/* Navigation Links */}

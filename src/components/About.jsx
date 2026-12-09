@@ -29,6 +29,7 @@ export default function About() {
       img: "/images/strength_01.png",
       tag: "TECHNICAL AUDIT",
       badgeBg: "bg-blue-600",
+
       highlights: ["Comprehensive load & structural audit", "Spatial & ergonomic workflow assessment", "Technical constraint analysis"]
     },
     {
@@ -392,10 +393,10 @@ export default function About() {
                       {/* Circle Node */}
                       <div
                         className={`w-11 h-11 sm:w-14 sm:h-14 rounded-full flex items-center justify-center font-mono font-black text-xs sm:text-sm transition-all duration-300 shadow-xl ${isActive
-                            ? "bg-white text-blue-600 ring-4 ring-sky-400/80 scale-110 shadow-[0_0_30px_rgba(255,255,255,0.9)]"
-                            : isPassed
-                              ? "bg-gradient-to-tr from-blue-600 to-sky-400 text-white border-2 border-white"
-                              : "bg-slate-950/90 text-slate-400 border-2 border-slate-800 hover:border-white hover:text-white"
+                          ? "bg-white text-blue-600 ring-4 ring-sky-400/80 scale-110 shadow-[0_0_30px_rgba(255,255,255,0.9)]"
+                          : isPassed
+                            ? "bg-gradient-to-tr from-blue-600 to-sky-400 text-white border-2 border-white"
+                            : "bg-slate-950/90 text-slate-400 border-2 border-slate-800 hover:border-white hover:text-white"
                           }`}
                       >
                         {step.num}
@@ -432,7 +433,7 @@ export default function About() {
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
                     transition={{ duration: 0.4 }}
-                    className="bg-slate-950/90 border border-slate-800 shadow-[0_25px_60px_rgba(3,7,18,0.7)] backdrop-blur-xl rounded-3xl overflow-hidden grid md:grid-cols-12 items-stretch h-[480px] sm:h-[440px] md:h-[420px]"
+                    className="bg-slate-950/90 border border-slate-800 shadow-[0_25px_60px_rgba(3,7,18,0.7)] backdrop-blur-xl rounded-3xl overflow-hidden grid md:grid-cols-12 items-stretch min-h-[420px] md:h-[420px]"
                   >
                     {/* Left Column: Feature Photo (Animates in from Left) */}
                     <motion.div
@@ -781,8 +782,8 @@ export default function About() {
                     whileHover={{ scale: isActive ? 1.3 : 1.2, rotate: 12 }}
                     whileTap={{ scale: 0.9 }}
                     className={`absolute -translate-x-1/2 -translate-y-1/2 transition-all duration-500 ease-out z-20 flex items-center justify-center rounded-full ${isActive
-                        ? "w-14 h-14 sm:w-20 sm:h-20 bg-gradient-to-tr from-blue-600 via-blue-500 to-sky-400 text-white shadow-2xl shadow-blue-500/60 border-4 border-white scale-125 ring-4 ring-blue-400/40"
-                        : "w-11 h-11 sm:w-16 sm:h-16 bg-white border border-slate-200 shadow-xl text-blue-600 hover:border-blue-400 hover:scale-110"
+                      ? "w-14 h-14 sm:w-20 sm:h-20 bg-gradient-to-tr from-blue-600 via-blue-500 to-sky-400 text-white shadow-2xl shadow-blue-500/60 border-4 border-white scale-125 ring-4 ring-blue-400/40"
+                      : "w-11 h-11 sm:w-16 sm:h-16 bg-white border border-slate-200 shadow-xl text-blue-600 hover:border-blue-400 hover:scale-110"
                       }`}
                   >
                     <IconComp className={`${isActive ? "w-6 h-6 sm:w-8 sm:h-8" : "w-5 h-5 sm:w-7 sm:h-7"} transition-transform duration-300`} />
