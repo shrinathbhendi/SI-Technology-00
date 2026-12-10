@@ -223,8 +223,8 @@ const ACCESSORIES = [
   {
     id: "ac-conn-accessories",
     name: "Modular Profile Connection Accessories & Joints",
-    image: "/images/hero111.png",
-    gallery: ["/images/hero111.png", "/images/hero 111.png"],
+    image: "/images/Aluminium profile connection accessories.png",
+    gallery: ["/images/Aluminium profile connection accessories.png"],
     desc: "Complete collection of precision connection accessories and joint elements for aluminium profiles, including die-cast corner brackets, internal hidden joints, pivot hinges, cube connectors, gussets, and structural mounting hardware.",
     specs: {
       "Compatible Profiles": "2020 / 3030 / 4040 / 4545 / 8080 Series T-Slot & V-Slot",

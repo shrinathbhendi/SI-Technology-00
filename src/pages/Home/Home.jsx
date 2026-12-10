@@ -143,7 +143,7 @@ export default function Home() {
       imageScale: "h-[300px] sm:h-[440px] lg:h-[500px] xl:h-[540px]"
     },
     {
-      image: "/images/hero111.png",
+      image: "/images/Aluminium profile connection accessories.png",
       title1: "Modular Connection",
       title2: "Elements & Joints.",
       subtitle: "Die-Cast Corner Brackets, Flat Joint Plates, Hinges, Handles & Structural Hardware.",
@@ -867,7 +867,7 @@ export default function Home() {
           },
           {
             num: "03", title: "Modular Connection Accessories", series: "Joint Elements", tags: ["Corner Brackets", "Joint Plates", "Hinges & Handles"],
-            img: "/images/hero111.png",
+            img: "/images/Aluminium profile connection accessories.png",
             desc: "Die-cast corner brackets, flat joint plates, cube connectors, hinges, and structural assembly accessories for modular profile systems.",
             link: "/products?category=connecting-elements",
           },
