@@ -466,7 +466,7 @@ export default function Home() {
           <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             {/* Container card in Steel-Grey theme with Background Light Blue Floating Circles */}
             <div className="bg-[rgb(158,175,181)] backdrop-blur-md rounded-3xl border border-slate-300/80 shadow-2xl p-6 sm:p-10 lg:p-12 overflow-hidden relative">
-              
+
               {/* ─── FLOATING LIGHT BLUE BACKSIDE CIRCLES (AT EXACT USER RED-CIRCLED LOCATIONS) ─── */}
               {/* 1. Top-Left Corner Circle */}
               <motion.div
@@ -1211,7 +1211,7 @@ export default function Home() {
                       src={[
                         "/images/3D IMAGE WITH NAME SI-20260716T110720Z-1-001/3D IMAGE WITH NAME SI/40 X 40 H.png",
                         "/images/workstations/workstations_001.jpg",
-                        "/images/strength_01.png",
+                        "/images/photo111.png",
                         "/images/workstations/workstations_010.jpg",
                         "/images/pipe_joint/pipe_joint_001.jpg",
                         "/images/gallery/conveyor.png"
@@ -1263,7 +1263,7 @@ export default function Home() {
                   {[
                     "/images/3D IMAGE WITH NAME SI-20260716T110720Z-1-001/3D IMAGE WITH NAME SI/40 X 40 H.png",
                     "/images/workstations/workstations_001.jpg",
-                    "/images/strength_01.png",
+                    "/images/photo111.png",
                     "/images/workstations/workstations_010.jpg",
                     "/images/pipe_joint/pipe_joint_001.jpg",
                     "/images/gallery/conveyor.png"
@@ -1271,11 +1271,10 @@ export default function Home() {
                     <button
                       key={idx}
                       onClick={() => setActivePillar(idx)}
-                      className={`relative h-13 rounded-xl overflow-hidden border-2 transition-all duration-300 flex-1 min-w-[48px] cursor-pointer ${
-                        activePillar === idx
+                      className={`relative h-13 rounded-xl overflow-hidden border-2 transition-all duration-300 flex-1 min-w-[48px] cursor-pointer ${activePillar === idx
                           ? "border-blue-600 scale-105 shadow-md ring-2 ring-blue-600/30"
                           : "border-slate-200 opacity-60 hover:opacity-100 hover:border-blue-300"
-                      }`}
+                        }`}
                     >
                       <img src={imgUrl} alt={`Pillar ${idx + 1}`} className="w-full h-full object-cover" />
                       <span className="absolute inset-0 bg-black/40 flex items-center justify-center text-white font-mono text-xs font-black">
@@ -1389,11 +1388,10 @@ export default function Home() {
                       <button
                         key={idx}
                         onClick={() => setActivePillar(idx)}
-                        className={`w-7 h-7 sm:w-9 sm:h-9 rounded-full font-mono text-xs font-black transition-all cursor-pointer ${
-                          activePillar === idx
+                        className={`w-7 h-7 sm:w-9 sm:h-9 rounded-full font-mono text-xs font-black transition-all cursor-pointer ${activePillar === idx
                             ? "bg-blue-600 text-white scale-110 shadow-md shadow-blue-600/30"
                             : "bg-slate-100 text-slate-500 hover:bg-blue-50 hover:text-blue-600"
-                        }`}
+                          }`}
                       >
                         {idx + 1}
                       </button>

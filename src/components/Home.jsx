@@ -1194,7 +1194,7 @@ export default function Home() {
                       src={[
                         "/images/3D IMAGE WITH NAME SI-20260716T110720Z-1-001/3D IMAGE WITH NAME SI/40 X 40 H.png",
                         "/images/workstations/workstations_001.jpg",
-                        "/images/strength_01.png",
+                        "/images/photo111.png",
                         "/images/workstations/workstations_010.jpg",
                         "/images/pipe_joint/pipe_joint_001.jpg",
                         "/images/gallery/conveyor.png"
@@ -1246,7 +1246,7 @@ export default function Home() {
                   {[
                     "/images/3D IMAGE WITH NAME SI-20260716T110720Z-1-001/3D IMAGE WITH NAME SI/40 X 40 H.png",
                     "/images/workstations/workstations_001.jpg",
-                    "/images/strength_01.png",
+                    "/images/photo111.png",
                     "/images/workstations/workstations_010.jpg",
                     "/images/pipe_joint/pipe_joint_001.jpg",
                     "/images/gallery/conveyor.png"
