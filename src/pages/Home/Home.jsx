@@ -1209,12 +1209,12 @@ export default function Home() {
                     <motion.img
                       key={activePillar}
                       src={[
-                        "/images/3D IMAGE WITH NAME SI-20260716T110720Z-1-001/3D IMAGE WITH NAME SI/40 X 40 H.png",
-                        "/images/workstations/workstations_001.jpg",
-                        "/images/photo111.png",
-                        "/images/workstations/workstations_010.jpg",
-                        "/images/pipe_joint/pipe_joint_001.jpg",
-                        "/images/gallery/conveyor.png"
+                        "/images/photo12.png",
+                        "/images/photo13.png",
+                        "/images/photo21.png",
+                        "/images/photo14.png",
+                        "/images/photo15.png",
+                        "/images/photo16.png"
                       ][activePillar]}
                       alt="Operating Pillar"
                       initial={{ opacity: 0, scale: 0.96 }}
@@ -1261,12 +1261,12 @@ export default function Home() {
                 {/* 6 Clickable Mini Thumbnails */}
                 <div className="flex items-center gap-2 pt-4 overflow-x-auto scrollbar-none">
                   {[
-                    "/images/3D IMAGE WITH NAME SI-20260716T110720Z-1-001/3D IMAGE WITH NAME SI/40 X 40 H.png",
-                    "/images/workstations/workstations_001.jpg",
-                    "/images/photo111.png",
-                    "/images/workstations/workstations_010.jpg",
-                    "/images/pipe_joint/pipe_joint_001.jpg",
-                    "/images/gallery/conveyor.png"
+                    "/images/photo12.png",
+                    "/images/photo13.png",
+                    "/images/photo21.png",
+                    "/images/photo14.png",
+                    "/images/photo15.png",
+                    "/images/photo16.png"
                   ].map((imgUrl, idx) => (
                     <button
                       key={idx}

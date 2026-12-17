@@ -14,7 +14,7 @@ function FlipCard({ cat, isActive }) {
 
   return (
     <div
-      className="relative w-[300px] sm:w-[320px] flex-shrink-0 cursor-pointer"
+      className="relative w-[270px] xs:w-[300px] sm:w-[320px] flex-shrink-0 cursor-pointer"
       style={{ perspective: "1000px" }}
       onMouseEnter={() => setFlipped(true)}
       onMouseLeave={() => setFlipped(false)}

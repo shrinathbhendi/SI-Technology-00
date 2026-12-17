@@ -5,7 +5,6 @@ import { SITE_CONFIG, getMailtoHref } from "../constants/siteConfig";
 import categoriesData from "../data/Categories.json";
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear();
 
   return (
     <footer className="bg-[#0a1128] text-white border-t border-blue-900/40 relative overflow-hidden">
@@ -41,7 +40,7 @@ export default function Footer() {
           </Link>
 
           <p className="text-blue-100/70 text-sm leading-relaxed font-light">
-            SI Technology is a leading Indian provider of premium industrial aluminium profile structures, conveyor paths, cleanroom partitioning, and lean manufacturing automation solutions.
+            S I Technology is a Pune-based manufacturer and supplier of industrial aluminium profiles, T-slot aluminium structures, industrial workstations, conveyor systems, FIFO racks, pipe and joint systems, modular partition systems, and customised industrial automation solutions.
           </p>
 
           <div className="flex items-center gap-2 text-blue-300/70 text-xs font-mono uppercase tracking-widest">
@@ -184,16 +183,21 @@ export default function Footer() {
       {/* ─── BOTTOM COPYRIGHT BAR ─── */}
       <div className="border-t border-blue-900/50 bg-[#030712] py-6 relative z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center gap-2 text-xs text-blue-200/70 text-center">
-          <p>© {currentYear} {SITE_CONFIG.company.name}. All rights reserved.</p>
-          <p className="font-light text-blue-200/50">
-            Developed By{" "}
+          <p>© 2018 {SITE_CONFIG.company.name}. All rights reserved.</p>
+          <p className="font-light text-blue-200/50 flex items-center justify-center gap-2">
+            <span>Developed By</span>
             <a
               href="https://mindaxisinnovation.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white hover:text-blue-400 transition-colors font-semibold"
+              className="inline-flex items-center bg-white rounded-md px-2 py-1 shadow-sm hover:opacity-90 transition-opacity"
+              aria-label="MindAxis Innovation Pvt Ltd."
             >
-              MindAxis Innovation Pvt Ltd.
+              <img
+                src="/images/mindaxis-logo.jpg"
+                alt="MindAxis Innovation Pvt Ltd."
+                className="h-6 sm:h-7 w-auto object-contain"
+              />
             </a>
           </p>
         </div>

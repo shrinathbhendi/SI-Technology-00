@@ -25,7 +25,7 @@ export const SITE_CONFIG = {
     },
     googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.697426177114!2d73.79155987597334!3d18.45199657140927!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc295982845c479%3A0xe54cdbfae7cf15c9!2sSI%20Technology!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin",
     googleMapsLink: "https://maps.app.goo.gl/yJWh3d8D4rD9eX3k9", // SI Technology Google Map link
-    workingHours: "Mon – Sat | 9:00 AM – 6:00 PM IST"
+    workingHours: "Mon – Sat | 9:30 AM – 6:00 PM IST"
   },
   social: {
     linkedin: "https://www.linkedin.com/in/s-i-technology-?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
